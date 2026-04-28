@@ -1,7 +1,7 @@
 # 👋 Salut, c'est Vaizeur !
 
 🎓 **Étudiant à l'école 42**
-💻 Développeur passionné pendant mon temps libre
+💻 Développeur passionné
 🧱 Spécialisé dans le développement **Minecraft Bedrock (PocketMine)**
 
 ---
@@ -9,8 +9,8 @@
 ## 🚀 À propos de moi
 
 * 🎓 Étudiant à **42**
-* 🧠 Passionné par la **programmation système et backend**
-* 🎮 Je développe des **plugins et systèmes pour serveurs Minecraft Bedrock**
+* 🧠 Passionné par la **programmation backend**
+* 🎮 Je développe des **plugins pour des serveurs Minecraft Bedrock**
 * 🛠️ Je travaille souvent sur des projets **PocketMine-MP**
 * 🌙 Je code souvent sur mes projets persos pendant mon temps libre
 
@@ -44,8 +44,7 @@ Pendant mon temps libre je travaille sur :
 
 ## ☕ Fun fact
 
-> Je passe probablement trop de temps à coder des trucs Minecraft.
-
+> Je suis amoureux du parsing 
 ---
 
 ⭐ **N'hésite pas à regarder mes repos !**
