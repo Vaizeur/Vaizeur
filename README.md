@@ -1,7 +1,9 @@
 # 👋 Salut, c'est Vaizeur !
 
 🎓 **Étudiant à l'école 42**
+
 💻 Développeur passionné
+
 🧱 Spécialisé dans le développement **Minecraft Bedrock (PocketMine)**
 
 ---
