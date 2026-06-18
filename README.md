@@ -1,20 +1,17 @@
-# 👋 Salut, c'est Vaizeur !
+# 👋 Salut, c'est Oleksandr Alias Vaizeur !
 
 🎓 **Étudiant à l'école 42**
 
 💻 Développeur passionné
 
-🧱 Spécialisé dans le développement **Minecraft Bedrock (PocketMine)**
-
 ---
 
 ## 🚀 À propos de moi
 
-* 🎓 Étudiant à **42**
+* 🎓 Étudiant à l'école **42 Paris**
 * 🧠 Passionné par la **programmation backend**
-* 🎮 Je développe des **plugins pour des serveurs Minecraft Bedrock**
-* 🛠️ Je travaille souvent sur des projets **PocketMine-MP**
-* 🌙 Je code souvent sur mes projets persos pendant mon temps libre
+* 🛠️ Je travaille sur des projets **PocketMine-MP**
+* 🌙 J'aime toucher à tout et apprendre tous les jours
 
 ---
 
@@ -28,25 +25,30 @@
 
 ---
 
-## 🎮 Minecraft Development
+## 🚀 Projets 42
 
-Je développe principalement autour de **PocketMine-MP**
+| Projet          | Description                                                      | Technologies            |
+| --------------- | ---------------------------------------------------------------- | ----------------------- |
+| 🎮 [SoLong](https://github.com/Vaizeur/so_long)       | Jeu 2D avec gestion d'événements et de cartes                    | C, MiniLibX|
+| 🍝 [Philosophers](https://github.com/Vaizeur/philosophers)| Synchronisation de threads et gestion des ressources partagées   | C, pthreads, sémaphores |
+| 💻 [MiniShell](https://github.com/jordantalo/Minishell)   | Shell Unix avec pipes, redirections et variables d'environnement | C|
+| 🏰 [Cub3D](https://github.com/Vaizeur/cub3d/)        | Moteur graphique utilisant la technique du raycasting            | C, MiniLibX|
+| 📦 [CPP Modules](https://github.com/Vaizeur/cpp-modules-42)| Programmation orientée objet et C++98                            | C++98|
+| 🌐 [WebServ](https://github.com/Vaizeur/webserv)      | Serveur HTTP/1.1 non bloquant                                    | C++98|
 
----
+## 🧩 Projets personnels
 
-## 🧩 Projets perso
-
-Pendant mon temps libre je travaille sur :
-
-* 🔧 systèmes avancés pour **PocketMine**
-* 🖥️ projets en **C / C++**
-* 🎮 systèmes de jeu et gameplay
-
+| Projet | Description | Statut |
+|---------|-------------|---------|
+| 🪲 ScarabEscape | Évolution de SoLong avec davantage de gameplay et de fonctionnalités | 🚧 En développement |
+| ☁️ NsAether | Recréation de la dimension Aether pour PocketMine-MP 5 | 🚧 En développement |
+| 🔓 Open Source | Les projets personnels seront publiés une fois suffisamment avancés | 📅 Prévu |
 ---
 
 ## ☕ Fun fact
 
-> Je suis amoureux du parsing 
+> Je suis amoureux du parsing
+
 ---
 
 ⭐ **N'hésite pas à regarder mes repos !**
