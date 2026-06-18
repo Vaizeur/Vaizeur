@@ -31,7 +31,7 @@
 | --------------- | ---------------------------------------------------------------- | ----------------------- |
 | 🎮 [SoLong](https://github.com/Vaizeur/so_long)       | Jeu 2D avec gestion d'événements et de cartes                    | C, MiniLibX|
 | 🍝 [Philosophers](https://github.com/Vaizeur/philosophers)| Synchronisation de threads et gestion des ressources partagées   | C, pthreads, sémaphores |
-| 💻 [MiniShell](https://github.com/jordantalo/Minishell)   | Shell Unix avec pipes, redirections et variables d'environnement | C|
+| 💻 [MiniShell](https://github.com/jordantalo/Minishell)   | Shell Unix inspiré de Bash | C|
 | 🏰 [Cub3D](https://github.com/Vaizeur/cub3d/)        | Moteur graphique utilisant la technique du raycasting            | C, MiniLibX|
 | 📦 [CPP Modules](https://github.com/Vaizeur/cpp-modules-42)| Programmation orientée objet et C++98                            | C++98|
 | 🌐 [WebServ](https://github.com/Vaizeur/webserv)      | Serveur HTTP/1.1 non bloquant                                    | C++98|
