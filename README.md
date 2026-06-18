@@ -36,6 +36,8 @@
 | 📦 [CPP Modules](https://github.com/Vaizeur/cpp-modules-42)| Programmation orientée objet et C++98                            | C++98|
 | 🌐 [WebServ](https://github.com/Vaizeur/webserv)      | Serveur HTTP/1.1 non bloquant                                    | C++98|
 
+---
+
 ## 🧩 Projets personnels
 
 | Projet | Description | Statut |
