@@ -1,4 +1,4 @@
-# 👋 Salut, c'est Oleksandr Alias Vaizeur !
+# 👋 Salut, c'est Oleksandr Alias Vaiz !
 
 🎓 **Étudiant à l'école 42**
 
