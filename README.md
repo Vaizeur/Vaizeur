@@ -1,56 +1,76 @@
+<div align="center">
+
 # 👋 Salut, c'est Oleksandr Alias Vaiz !
 
-🎓 **Étudiant à l'école 42**
+### 🎓 Étudiant à 42 Paris · 💻 Développeur passionné
 
-💻 Développeur passionné
+Passionné par le développement backend, les systèmes et la programmation bas niveau.  
+J'aime comprendre comment les choses fonctionnent, concevoir des solutions et apprendre constamment de nouvelles technologies.
 
----
+**C · C++ · C# · PHP · SQL**
 
-## 🚀 À propos de moi
-
-* 🎓 Étudiant à l'école **42 Paris**
-* 🧠 Passionné par la **programmation backend**
-* 🛠️ Je travaille sur des projets **PocketMine-MP**
-* 🌙 J'aime toucher à tout et apprendre tous les jours
+</div>
 
 ---
 
-## 🧑‍💻 Langages que j'utilise
+## 📊 GitHub Overview
 
-![C](https://img.shields.io/badge/C-00599C?style=for-the-badge\&logo=c\&logoColor=white)
-![C++](https://img.shields.io/badge/C++-00599C?style=for-the-badge\&logo=cplusplus\&logoColor=white)
-![C#](https://img.shields.io/badge/C%23-239120?style=for-the-badge\&logo=csharp\&logoColor=white)
-![PHP](https://img.shields.io/badge/PHP-777BB4?style=for-the-badge\&logo=php\&logoColor=white)
-![SQL](https://img.shields.io/badge/SQL-003B57?style=for-the-badge\&logo=mysql\&logoColor=white)
+<div align="center">
+<table>
+<tr>
+<td width="50%" align="center">
+
+### 📈 GitHub Stats
+
+<img src="https://github-readme-stats.vercel.app/api?username=Vaizeur&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" width="100%" />
+
+</td>
+<td width="50%" align="center">
+
+### 💻 Top Languages
+
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Vaizeur&layout=compact&theme=tokyonight&hide_border=true" width="100%" />
+
+</td>
+</tr>
+</table>
+</div>
 
 ---
 
 ## 🚀 Projets 42
 
-| Projet          | Description                                                      | Technologies            |
-| --------------- | ---------------------------------------------------------------- | ----------------------- |
-| 🎮 [SoLong](https://github.com/Vaizeur/so_long)       | Jeu 2D avec gestion d'événements et de cartes                    | C, MiniLibX|
-| 🍝 [Philosophers](https://github.com/Vaizeur/philosophers)| Synchronisation de threads et gestion des ressources partagées   | C, pthreads, sémaphores |
-| 💻 [MiniShell](https://github.com/jordantalo/Minishell)   | Shell Unix inspiré de Bash | C|
-| 🏰 [Cub3D](https://github.com/Vaizeur/cub3d/)        | Moteur graphique utilisant la technique du raycasting            | C, MiniLibX|
-| 📦 [CPP Modules](https://github.com/Vaizeur/cpp-modules-42)| Programmation orientée objet et C++98                            | C++98|
-| 🌐 [WebServ](https://github.com/Vaizeur/webserv)      | Serveur HTTP/1.1 non bloquant                                    | C++98|
+| Projet | Description | Technologies |
+|:---|:---|:---|
+| 🎮 [SoLong](https://github.com/Vaizeur/so_long) | Jeu 2D avec gestion d'événements et de cartes | C, MiniLibX |
+| 🍝 [Philosophers](https://github.com/Vaizeur/philosophers) | Synchronisation de threads et gestion des ressources partagées | C, pthreads, sémaphores |
+| 💻 [MiniShell](https://github.com/jordantalo/Minishell) | Shell Unix inspiré de Bash | C |
+| 🏰 [Cub3D](https://github.com/Vaizeur/cub3d/) | Moteur graphique utilisant la technique du raycasting | C, MiniLibX |
+| 📦 [CPP Modules](https://github.com/Vaizeur/cpp-modules-42) | Programmation orientée objet et C++98 | C++98 |
+| 🌐 [WebServ](https://github.com/Vaizeur/webserv) | Serveur HTTP/1.1 non bloquant | C++98 |
 
 ---
 
 ## 🧩 Projets personnels
 
 | Projet | Description | Statut |
-|---------|-------------|---------|
-| 🪲 ScarabEscape | Évolution de SoLong avec davantage de gameplay et de fonctionnalités | 🚧 En développement |
-| ☁️ NsAether | Recréation de la dimension Aether pour PocketMine-MP 5 | 🚧 En développement |
-| 🔓 Open Source | Les projets personnels seront publiés une fois suffisamment avancés | 📅 Prévu |
----
-
-## ☕ Fun fact
-
-> Je suis amoureux du parsing
+|:---|:---|:---|
+| . | . | 🚧 En développement |
 
 ---
 
-⭐ **N'hésite pas à regarder mes repos !**
+## ☕ Fun Fact
+
+<div align="center">
+
+> ❤️ Je suis amoureux du parsing.
+
+</div>
+
+---
+
+<div align="center">
+
+⭐ **N'hésite pas à explorer mes repositories !**
+
+</div>
