@@ -61,11 +61,7 @@ J'aime comprendre comment les choses fonctionnent, concevoir des solutions et ap
 
 ## ☕ Fun Fact
 
-<div align="center">
-
-> ❤️ Je suis amoureux du parsing.
-
-</div>
+❤️ Je suis amoureux du parsing.
 
 ---
 
