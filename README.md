@@ -55,7 +55,7 @@ J'aime comprendre comment les choses fonctionnent, concevoir des solutions et ap
 
 | Projet | Description | Statut |
 |:---|:---|:---|
-| . | . | 🚧 En développement |
+| AegisSave | Libs C++ Pour la serialization de données | 🚧 En développement |
 
 ---
 
